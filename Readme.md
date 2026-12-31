@@ -1,3 +1,30 @@
+⚡ WINDOWS HELPER RAM IGPU (Pro Edition)
+A lightweight, free, and safe Windows optimization utility designed to clean RAM, boost integrated graphics (iGPU) and NVIDIA/AMD GPUs, and manage startup apps, services, and system files.
+
+✨ Key Features
+⚡ Full System Boost: One-click RAM cleanup, CPU tuning, and 0.5ms system timer optimization.
+🧠 CPU & RAM Management: Trim unused working sets via Win32 EmptyWorkingSet and enable Auto-RAM mode.
+🎮 iGPU & VRAM Optimization: Raise GPU scheduling priority, enable HAGS, and tune dedicated VRAM for Intel iGPUs.
+◆ NVIDIA & AMD Tweaks: Max power/low-latency profiles for NVIDIA and ULPS disablement for steadier frame pacing on AMD.
+🛠️ System & Disk Tools: Safe %TEMP% cleanup, startup manager, uninstaller, and non-essential service controls.
+❖ Customization (Settings): Arabic & English support, multiple themes, Glassmorphism styling, and interactive click sounds.
+🛡️ 100% Safe & Open Source
+Fully Open Source: The source code (win_booster.py) is available for full review and inspection.
+Personal Files Untouched: Cleanup is strictly limited to working sets and %TEMP%.
+No Telemetry or Data Collection: Runs locally offline with zero external connections.
+Official Windows Interfaces: Relies on standard Windows APIs and utilities (Win32 API, powercfg, sc, SFC).
+🚀 How to Run
+Option 1: Prebuilt Executable (EXE)
+Download WINDOWS HELPER RAM IGPU.exe from Releases.
+Run as Administrator for full optimization privileges.
+Option 2: Run from Source (Python)
+pip install psutil
+python win_booster.py
+👨‍💻 Developer & Contact
+Developer: mustafadev
+
+Telegram: https://t.me/mustafa20052005
+
 # ⚡ WINDOWS HELPER RAM IGPU (Pro Edition)
 
 أداة احترافية خفيفة ومجانية لتحسين وتسريع نظام **Windows**، تنظيف الذاكرة العشوائية (**RAM**)، تعزيز أداء الكرت المدمج (**iGPU**) وكروت **NVIDIA / AMD**، وإدارة البرامج والخدمات بأمان تام.
@@ -42,31 +69,8 @@ python win_booster.py
 
 - **تطوير:** `mustafadev`
 - **تيليجرام:** [https://t.me/mustafa20052005](https://t.me/mustafa20052005)
-# ⚡ WINDOWS HELPER RAM IGPU (Pro Edition)
 
-A lightweight, free, and safe Windows optimization utility designed to clean RAM, boost integrated graphics (iGPU) and NVIDIA/AMD GPUs, and manage startup apps, services, and system files.
 
-## ✨ Key Features
-- ⚡ **Full System Boost:** One-click RAM cleanup, CPU tuning, and 0.5ms system timer optimization.
-- 🧠 **CPU & RAM Management:** Trim unused working sets via Win32 `EmptyWorkingSet` and enable Auto-RAM mode.
-- 🎮 **iGPU & VRAM Optimization:** Raise GPU scheduling priority, enable HAGS, and tune dedicated VRAM for Intel iGPUs.
-- ◆ **NVIDIA & AMD Tweaks:** Max power/low-latency profiles for NVIDIA and ULPS disablement for steadier frame pacing on AMD.
-- 🛠️ **System & Disk Tools:** Safe `%TEMP%` cleanup, startup manager, uninstaller, and non-essential service controls.
-- ❖ **Customization (Settings):** Arabic & English support, multiple themes, Glassmorphism styling, and interactive click sounds.
-
-## 🛡️ 100% Safe & Open Source
-1. **Fully Open Source:** The source code (`win_booster.py`) is available for full review and inspection.
-2. **Personal Files Untouched:** Cleanup is strictly limited to working sets and `%TEMP%`.
-3. **No Telemetry or Data Collection:** Runs locally offline with zero external connections.
-4. **Official Windows Interfaces:** Relies on standard Windows APIs and utilities (`Win32 API`, `powercfg`, `sc`, `SFC`).
-
-## 🚀 How to Run
-
-### Option 1: Prebuilt Executable (EXE)
-1. Download `WINDOWS HELPER RAM IGPU.exe` from **Releases**.
-2. Run as Administrator for full optimization privileges.
-
-### Option 2: Run from Source (Python)
 ```bash
 pip install psutil
 python win_booster.py
