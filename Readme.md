@@ -27,10 +27,6 @@ A lightweight, free, and safe Windows optimization utility designed to clean RAM
 pip install psutil
 python win_booster.py
 
-👨‍💻 Developer & Contact
-Developer: mustafadev
-
-Telegram: https://t.me/mustafa20052005
 
 # ⚡ WINDOWS HELPER RAM IGPU (Pro Edition)
 
@@ -68,16 +64,8 @@ Telegram: https://t.me/mustafa20052005
 ```bash
 pip install psutil
 python win_booster.py
-```
-
----
-
-## 👨‍💻 المطور والتواصل (Developer)
-
-- **تطوير:** `mustafadev`
-- **تيليجرام:** [https://t.me/mustafa20052005](https://t.me/mustafa20052005)
-
-
-```bash
+👨‍💻 المطور والتواصل (Developer)
+تطوير: mustafadev
+تيليجرام: https://t.me/mustafa20052005
 pip install psutil
 python win_booster.py
